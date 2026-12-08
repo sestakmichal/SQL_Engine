@@ -12,6 +12,8 @@ struct Row {
     std::int64_t region;
 };
 
+static_assert(sizeof(Row) == 32, "Row must stay 32 bytes for the benchmark");
+
 class RowStore {
    public:
     void append(const Row& row) { rows_.push_back(row); }

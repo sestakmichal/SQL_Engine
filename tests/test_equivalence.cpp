@@ -1,7 +1,7 @@
 #include <catch2/catch_test_macros.hpp>
 #include <random>
-#include <sql_engine/column.hpp>
-#include <sql_engine/row.hpp>
+#include <storage/column.hpp>
+#include <storage/row.hpp>
 
 using sql_engine::Column;
 using sql_engine::Row;

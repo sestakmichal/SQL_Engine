@@ -1,6 +1,6 @@
 #include <catch2/catch_test_macros.hpp>
 #include <cstdint>
-#include <sql_engine/column.hpp>
+#include <storage/column.hpp>
 
 using sql_engine::Column;
 

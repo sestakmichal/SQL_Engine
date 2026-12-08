@@ -6,10 +6,12 @@ FetchContent_MakeAvailable(Catch2)
 
 add_executable(tests
   test_column.cpp
+  test_data_gen.cpp
   test_row.cpp
   test_equivalence.cpp
   test_table.cpp
 )
+target_include_directories(tests PRIVATE ${PROJECT_SOURCE_DIR}/bench)
 target_link_libraries(tests PRIVATE sql_engine_lib Catch2::Catch2WithMain)
 
 include(CTest)

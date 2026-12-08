@@ -6,5 +6,5 @@ FetchContent_Declare(benchmark
   GIT_TAG v1.8.3)
 FetchContent_MakeAvailable(benchmark)
 
-# add_executable(executable bench_scan.cpp)
-#target_link_libraries(bench_scan PRIVATE sql_engine_lib benchmark::benchmark_main)
+add_executable(bench_scan bench_scan.cpp)
+target_link_libraries(bench_scan PRIVATE sql_engine_lib benchmark::benchmark_main)

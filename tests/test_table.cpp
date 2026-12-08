@@ -1,8 +1,8 @@
 #include <catch2/catch_test_macros.hpp>
 #include <cstdint>
 #include <random>
-#include <sql_engine/row.hpp>
-#include <sql_engine/table.hpp>
+#include <storage/row.hpp>
+#include <storage/table.hpp>
 
 using sql_engine::Row;
 using sql_engine::RowStore;

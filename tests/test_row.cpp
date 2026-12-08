@@ -1,5 +1,5 @@
 #include <catch2/catch_test_macros.hpp>
-#include <sql_engine/row.hpp>
+#include <storage/row.hpp>
 
 using sql_engine::Row;
 using sql_engine::RowStore;

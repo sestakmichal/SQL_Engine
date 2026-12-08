@@ -1,4 +1,7 @@
 #pragma once
+#include <cstddef>
+#include <cstdint>
+
 #include "column.hpp"
 #include "row.hpp"
 
@@ -11,9 +14,9 @@ class Table {
         price_.append(row.price);
         qty_.append(row.qty);
         region_.append(row.region);
-    };
+    }
 
-    Row get_row(std::int64_t i) { return Row{id_[i], price_[i], qty_[i], region_[i]}; }
+    Row get_row(std::size_t i) const { return Row{id_[i], price_[i], qty_[i], region_[i]}; }
 
     void reserve(std::size_t n) {
         id_.reserve(n);

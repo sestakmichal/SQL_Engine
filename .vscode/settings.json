@@ -1,0 +1,5 @@
+{
+  "cmake.useCMakePresets": "always",
+  "clangd.arguments": ["--compile-commands-dir=build/debug"],
+  "editor.formatOnSave": true
+}

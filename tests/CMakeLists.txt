@@ -5,9 +5,10 @@ FetchContent_Declare(Catch2
 FetchContent_MakeAvailable(Catch2)
 
 add_executable(tests
-  # future tests
-  # test_column.cpp
-  # test_row.cpp
+  test_column.cpp
+  test_row.cpp
+  test_equivalence.cpp
+  test_table.cpp
 )
 target_link_libraries(tests PRIVATE sql_engine_lib Catch2::Catch2WithMain)
 

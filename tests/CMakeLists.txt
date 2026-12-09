@@ -10,6 +10,7 @@ add_executable(tests
   test_row.cpp
   test_equivalence.cpp
   test_table.cpp
+  test_schema.cpp
 )
 target_include_directories(tests PRIVATE ${PROJECT_SOURCE_DIR}/bench)
 target_link_libraries(tests PRIVATE sql_engine_lib Catch2::Catch2WithMain)
